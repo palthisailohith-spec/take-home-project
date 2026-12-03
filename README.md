@@ -105,6 +105,12 @@ rolling updates when the cluster has capacity for the extra pod and the new
 version is healthy. It does not guarantee availability during node failures;
 single-node Minikube remains a single point of failure.
 
+## What I'd change with more time
+
+- Run the k8s manifests on a real cluster and demo the zero-downtime rollout under live traffic, instead of only validating the manifests locally.
+- Add a `/metrics` endpoint and scrape it with Prometheus, with an alert on health-check failures wired to the runbook.
+- Add CI (GitHub Actions) to build the image, run the tests, and scan it before anything gets merged.
+
 References: [Kubernetes Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/),
 [Pod termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination),
 [Minikube image builds](https://minikube.sigs.k8s.io/docs/handbook/pushing/#7-building-images-inside-of-minikube-using-local-source-code),
