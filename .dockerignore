@@ -1,0 +1,7 @@
+# Only application, dependency and test files belong in the build context.
+*
+!Dockerfile
+!requirements.txt
+!requirements-dev.txt
+!app.py
+!test_app.py
